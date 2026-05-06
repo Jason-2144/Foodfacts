@@ -1,0 +1,278 @@
+/* App Container & Layout */
+.app-container {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 2.5rem;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2.5rem;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logo-icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  background-color: #10b981;
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-inner {
+  width: 1.25rem;
+  height: 1.25rem;
+  background-color: #ffffff;
+  border-radius: 9999px;
+}
+
+.title {
+  font-size: 1.875rem;
+  font-weight: 900;
+  letter-spacing: -0.05em;
+  color: #059669;
+}
+
+.header-nav {
+  display: flex;
+  gap: 2rem;
+  font-weight: 600;
+  color: #94a3b8;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+/* Hero Section */
+.hero-section {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 900;
+  color: #1e293b;
+  margin-bottom: 1rem;
+}
+
+.hero-subtitle {
+  color: #64748b;
+  font-size: 1.125rem;
+  font-weight: 500;
+}
+
+/* Search Form */
+.search-form {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background-color: #ffffff;
+  padding: 0.75rem;
+  padding-left: 2rem;
+  border-radius: 9999px;
+  box-shadow: 0 25px 50px -12px rgba(6, 78, 59, 0.1);
+  margin-bottom: 4rem;
+  border: 1px solid #f1f5f9;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+}
+
+.search-icon {
+  color: #cbd5e1;
+  flex-shrink: 0;
+}
+
+.search-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: #0f172a;
+  padding: 0;
+}
+
+.search-input::placeholder {
+  color: #cbd5e1;
+}
+
+.search-button {
+  background-color: #f97316;
+  color: #ffffff;
+  font-weight: 700;
+  padding: 1rem 2.5rem;
+  border-radius: 9999px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s, box-shadow 0.2s;
+  box-shadow: 0 10px 15px -3px rgba(249, 115, 22, 0.3);
+}
+
+.search-button:hover {
+  background-color: #ea580c;
+}
+
+/* States */
+.loading, .no-results, .initial-state {
+  text-align: center;
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: #64748b;
+  margin: 2rem 0;
+}
+
+.no-results {
+  color: #ef4444;
+}
+
+/* Food List */
+.food-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+/* Food Card */
+.food-card {
+  background-color: #ffffff;
+  border-radius: 2.5rem;
+  padding: 1.5rem;
+  box-shadow: 0 20px 25px -5px rgba(6, 78, 59, 0.05);
+  border: 1px solid #f8fafc;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s, box-shadow 0.2s;
+  text-align: left;
+}
+
+.food-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 25px 30px -5px rgba(6, 78, 59, 0.1);
+}
+
+.food-image-container {
+  height: 10rem;
+  background: linear-gradient(to bottom right, #ecfdf5, #d1fae5);
+  border-radius: 1.5rem;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.food-image {
+  width: 80%;
+  height: 80%;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.food-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.food-info-header {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.food-brand {
+  display: block;
+  font-size: 0.625rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #10b981;
+  margin-bottom: 0.25rem;
+}
+
+.food-name {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1e293b;
+  line-height: 1.25;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.nutrition-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  margin-top: auto;
+}
+
+.nutrition-item {
+  padding: 0.75rem;
+  border-radius: 1rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.nutrition-label {
+  font-size: 0.625rem;
+  text-transform: uppercase;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.nutrition-value {
+  font-size: 1.125rem;
+  font-weight: 900;
+  color: #0f172a;
+}
+
+/* Colors for Nutrition Pills */
+.nutrition-item.calories {
+  background-color: #ecfdf5;
+}
+.nutrition-item.calories .nutrition-label {
+  color: #059669;
+}
+
+.nutrition-item.protein {
+  background-color: #eff6ff;
+}
+.nutrition-item.protein .nutrition-label {
+  color: #2563eb;
+}
+
+.nutrition-item.carbs {
+  background-color: #fff7ed;
+}
+.nutrition-item.carbs .nutrition-label {
+  color: #ea580c;
+}
+
+.nutrition-item.fat {
+  background-color: #fffbeb;
+}
+.nutrition-item.fat .nutrition-label {
+  color: #d97706;
+}
+
